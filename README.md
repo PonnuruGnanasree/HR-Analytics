@@ -1,9 +1,7 @@
-🚀 HR Analytics Dashboard (End-to-End Project)
-
+# 🚀 HR Analytics Dashboard (End-to-End Project)
 ---
 
-📌 Project Overview
-
+## 📌 Project Overview
 This project is an end-to-end HR Analytics project built using Excel, MySQL, Power BI, and Tableau as part of the ExcelR Project Bootcamp (Group 6).
 
 Analyzed 50,000 employee records to understand attrition, salary, working years, work-life balance, and promotions, so HR teams can make data-driven decisions.
